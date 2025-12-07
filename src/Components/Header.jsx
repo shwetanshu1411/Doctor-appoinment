@@ -1,0 +1,29 @@
+// import React from 'react'
+import groupphotos from '../assets/groupphotos.jpeg';
+import dropdownicon from '../assets/dropdownicon.png';
+import headergroupphoto from '../assets/headergroupphoto.jpeg';
+function Header() {
+  return (
+    <div className='flex flex-col md:flex-row flex-wrap bg-gray-600 rounded-lg px-6 md:px-10 lg:px-20'>
+      {/*left side */}
+      <div className='md:w-1/2 flex flex-col items-start justify-center gap-4 py-10 m-auto md:py-[10vw] md:mb-[-30px]'>
+          <p className='text-3xl md:text-4xl lg:text-5xl text-white font-semibold leading-tight md:leading-tight lg:loading-tight'>
+            Book Appoinment <br />With Trusted Doctors
+          </p>
+          <div className=' FLEX flex-col md:flex-row items-center gap-3 text-white text-sm font-light'>
+            <img className='w-28' src={groupphotos} alt="dr group photos" />
+            <p>Simply browse through our extensive list of trusted doctors, <br />schedule you appoinment hassle free</p>
+          </div>
+          <a href="Speciality" className='flex items-center gap-2 bg-white px-8 py-3 rounded-full text-gray text-sm m-auto md:m-0 hover:scale-105 transition-all duration-300'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       >
+            Book Appoinment <img className='w-3' src={dropdownicon} alt="" />
+          </a>
+      </div>
+        {/*right side */}
+        <div className='md:w-1/2 relative'>
+            <img className='w-full min-h-80 md:absolute bottom-0 h-auto rounded-lg' src={headergroupphoto} alt="header group photos" />
+        </div>
+    </div>
+  )
+}
+
+export default Header
